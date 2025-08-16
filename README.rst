@@ -23,7 +23,7 @@ Compatibility
 -------------
 
 | The following games are known to be compatible with this program:
-| \* 東亰ザナドゥ / Tokyo Xanadu (PC)
+* 東亰ザナドゥ / Tokyo Xanadu (PC)
 
 License
 -------
